@@ -444,7 +444,7 @@ def process_command_line(args):
     isa_extensions = [
         'SSE2', 'SSSE3', 'SSE4.1', 'SSE4.2', 'AVX2', 'BMI2', 'RDRAND', 'RDSEED',
         'AES-NI', 'SHA-NI',
-        'AltiVec', 'NEON', 'ARMv8 Crypto', 'POWER Crypto']
+        'AltiVec', 'NEON', 'ARMv8 Crypto', 'POWER Crypto', 'LASX', 'LSX']
 
     for isa_extn_name in isa_extensions:
         isa_extn = isa_extn_name.lower().replace(' ', '')
